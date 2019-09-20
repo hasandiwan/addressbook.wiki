@@ -94,3 +94,19 @@ extconf failed, exit code 1
 
 Gem files will remain installed in C:/rubyinstaller-2.4.7-1-x64/lib/ruby/gems/2.4.0/gems/nio4r-1.2.1 for inspection.
 Results logged to C:/rubyinstaller-2.4.7-1-x64/lib/ruby/gems/2.4.0/extensions/x64-mingw32/2.4.0/nio4r-1.2.1/gem_make.out
+
+________________________
+mkmf.log
+
+"x86_64-w64-mingw32-gcc -o conftest.exe -IC:/rubyinstaller-2.4.7-1-x64/include/ruby-2.4.0/x64-mingw32 -IC:/rubyinstaller-2.4.7-1-x64/include/ruby-2.4.0/ruby/backward -IC:/rubyinstaller-2.4.7-1-x64/include/ruby-2.4.0 -I. -D_FORTIFY_SOURCE=2 -D__USE_MINGW_ANSI_STDIO=1 -DFD_SETSIZE=2048 -D_WIN32_WINNT=0x0501 -D__MINGW_USE_VC2005_COMPAT -D_FILE_OFFSET_BITS=64  -O3 -fno-fast-math conftest.c  -L. -LC:/rubyinstaller-2.4.7-1-x64/lib -L. -pipe -s     -lx64-msvcrt-ruby240  -lgmp -lshell32 -lws2_32 -liphlpapi -limagehlp -lshlwapi  "
+checked program was:
+/* begin */
+1: #include "ruby.h"
+2: 
+3: #include <winsock2.h>
+4: #include <windows.h>
+5: int main(int argc, char **argv)
+6: {
+7:   return 0;
+8: }
+/* end */
